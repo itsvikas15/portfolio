@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Projects | Vikas Maurya</title>
+    <meta name="description"
+        content="A showcase of projects developed by Vikas Maurya, featuring AR systems, AI tools, and more.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body class="fade-in">
+    <div class="bg-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+
+
+
+    <header>
+        <nav class="navbar">
+            <h2 class="logo"><a href="index.html" style="text-decoration: none; color: inherit;">Vikas.</a></h2>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="projects.html" class="active">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="resume.html">Resume</a></li>
+            </ul>
+            <button id="darkBtn" onclick="toggleDark()">☀️</button>
+        </nav>
+    </header>
+
+    <section class="page-section">
+        <h1>Featured Projects</h1>
+
+        <div class="cards">
+            <a href="https://modern-tic-tac-toe.onrender.com" target="_blank" style="text-decoration: none; color: inherit;">
+                <div class="card" data-tilt>
+                    <h3><i class="fas fa-vr-cardboard"></i> Moder Tic Tac Toe Game </h3>
+                    <p> Built a responsive Tic Tac Toe web application supporting both local and online multiplayer
+                        gameplay. Integrated dynamic game logic, real-time updates, and win/draw detection for an
+                        interactive experience.</p>
+                </div>
+            </a>
+
+            <div class="card" data-tilt>
+                <h3><i class="fas fa-gamepad"></i> Hangman Pro</h3>
+                <p>Advanced word-guessing engine with modular Python logic. Features optimized performance and a clean,
+                    responsive interface.</p>
+            </div>
+
+            <div class="card" data-tilt>
+                <h3><i class="fas fa-calendar-alt"></i> Auto-Scheduler</h3>
+                <p>Intelligent timetable generation system. Uses optimization algorithms to eliminate scheduling
+                    conflicts and improve resource management.</p>
+            </div>
+
+            <div class="card" data-tilt>
+                <h3><i class="fas fa-shield-alt"></i> News Sentinel</h3>
+                <p>AI-driven Fake News Detection using NLP and Machine Learning. Classifies data authenticity with high
+                    accuracy via text analysis.</p>
+            </div>
+        </div>
+    </section>
+
+
+    <footer>
+        <p>© 2025 Vikas Maurya</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
